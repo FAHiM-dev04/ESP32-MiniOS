@@ -1,4 +1,4 @@
-# ESP32 MiniOS — Calculator + SPIFFS File Manager build
+# ESP32 MiniOS 
 
 This project is a browser-accessible MiniOS prototype for the classic ESP32 DevKit V1 using ESP-IDF 5.x and FreeRTOS.
 
